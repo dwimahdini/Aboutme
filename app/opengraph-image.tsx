@@ -60,7 +60,8 @@ export default async function Image() {
               fontSize: 21,
               fontWeight: 800,
               letterSpacing: 2,
-              width: 330,
+              width: 430,
+              whiteSpace: "nowrap",
             }}
           >
             PORTOFOLIO • PEKANBARU
