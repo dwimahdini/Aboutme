@@ -139,6 +139,16 @@ export const dictionaries = {
             "Chatbot Generative AI berbasis Hybrid RAG dengan integrasi RIASEC untuk rekomendasi jurusan kuliah. Proyek tugas akhir, dipublikasikan sebagai jurnal ilmiah di JUPTIK. Saya membangun knowledge base-nya dari data entry dan data cleaning literatur fisik ke database yang terstruktur.",
         },
         {
+          title: "Gempa Global — Pantau Gempa Dunia & Indonesia",
+          description:
+            "Website pemantau gempa global dari data terbuka USGS: peta interaktif Leaflet (Esri World Street Map), daftar gempa 24 jam terakhir dan magnitudo 4,5+, plus gempa yang dirasakan. Auto-refresh tiap 1 menit dengan label LIVE vs SNAPSHOT, tanpa API key.",
+        },
+        {
+          title: "Jepretin — Photo Booth Online Gratis",
+          description:
+            "Bilik foto online gratis tanpa login: atur mode, layout, dan filter, pilih frame karnaval setelah foto jadi, lalu unduh atau cetak strip fotonya. Semua diproses di browser, foto tidak diunggah ke mana pun.",
+        },
+        {
           title: "Sistem Pembacaan Al-Qur'an & Hadis",
           description:
             "Aplikasi web full-stack untuk pembacaan Al-Qur'an dan Hadis dengan antarmuka interaktif dan responsif. Dibangun selama bekerja di Laboratorium Inkubator Bisnis TI UIN Suska Riau.",
@@ -348,6 +358,16 @@ export const dictionaries = {
           title: "Major-Recommendation Chatbot — Hybrid RAG + RIASEC",
           description:
             "A Generative AI chatbot based on Hybrid RAG with RIASEC integration for university-major recommendations. Final-year project, published as a journal article in JUPTIK. I built its knowledge base from data entry and data cleaning of physical literature into a structured database.",
+        },
+        {
+          title: "Gempa Global — Track Earthquakes Worldwide & in Indonesia",
+          description:
+            "A global earthquake tracker built on open USGS data: an interactive Leaflet map (Esri World Street Map), the last 24 hours of quakes and magnitude 4.5+ events, plus felt earthquakes. Auto-refreshes every minute with LIVE vs SNAPSHOT labels, no API key.",
+        },
+        {
+          title: "Jepretin — Free Online Photo Booth",
+          description:
+            "A free online photo booth with no login: pick a mode, layout, and filter, choose a carnival frame after the shot, then download or print your photo strip. Everything is processed in the browser — photos are never uploaded anywhere.",
         },
         {
           title: "Qur'an & Hadith Reading System",

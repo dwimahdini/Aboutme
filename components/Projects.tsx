@@ -118,7 +118,7 @@ export default function Projects() {
                     rel="noopener noreferrer"
                     className="mt-5 inline-flex items-center gap-2 text-[14px] font-bold text-ink underline decoration-tomato decoration-[3px] underline-offset-[5px] transition-colors hover:text-tomato-deep"
                   >
-                    {t.experience.viewJournal}
+                    {t.projects.viewProject}
                     <span className="grid h-8 w-8 place-items-center rounded-full border-[3px] border-ink bg-sun text-ink shadow-lw-sm transition-transform group-hover:translate-x-1">
                       <ArrowRight className="h-4 w-4" />
                     </span>

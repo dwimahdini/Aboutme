@@ -24,6 +24,24 @@ export const projects: Project[] = [
     category: "AI & RAG",
   },
   {
+    title: "Gempa Global — Pantau Gempa Dunia & Indonesia",
+    description:
+      "Website pemantau gempa global dari data terbuka USGS: peta interaktif Leaflet, daftar gempa 24 jam terakhir dan magnitudo 4,5+, auto-refresh tiap 1 menit dengan label LIVE.",
+    techStack: ["JavaScript", "Leaflet", "USGS API", "HTML/CSS"],
+    projectUrl: "https://akuratgempa.mahdini.my.id/",
+    status: "completed",
+    category: "Web App",
+  },
+  {
+    title: "Jepretin — Photo Booth Online Gratis",
+    description:
+      "Bilik foto online gratis tanpa login: pilih mode, layout, dan filter, lalu jepret dari kamera dan unduh strip fotonya. Semua diproses di browser, foto tidak diunggah ke server.",
+    techStack: ["Next.js", "React", "Tailwind CSS", "Canvas API"],
+    projectUrl: "https://jepretin-lvz6.netlify.app/",
+    status: "completed",
+    category: "Web App",
+  },
+  {
     title: "Sistem Pembacaan Al-Qur'an & Hadis",
     description:
       "Aplikasi web full-stack untuk pembacaan Al-Qur'an dan Hadis dengan antarmuka interaktif dan responsif.",
